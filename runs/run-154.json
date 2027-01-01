@@ -1,0 +1,140 @@
+{
+  "number": 154,
+  "runId": "47574097618",
+  "finished": "2026-12-05T22:02:36Z",
+  "status": "success",
+  "rows": [
+    {
+      "app": "intellij-community",
+      "repo": "jetbrains/intellij-community",
+      "lang": "Java",
+      "langPct": 48,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=bb59ad11-364e-4023-8ffe-6be6da7c0269",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372297",
+      "when": "2026-12-05T22:02:21Z",
+      "bytes": 9194720,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "apache-camel",
+      "repo": "apache/camel",
+      "lang": "Java",
+      "langPct": 99,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=ab664e1b-941f-44f3-b02e-e4828c6f8271",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372294",
+      "when": "2026-12-05T21:59:41Z",
+      "bytes": 3509458,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "apache-netbeans",
+      "repo": "apache/netbeans",
+      "lang": "Java",
+      "langPct": 84,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=51fe1f18-3cfa-4d6e-be4a-d7721cf47af1",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372049",
+      "when": "2026-12-05T22:00:34Z",
+      "bytes": 2787545,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "elasticsearch",
+      "repo": "elastic/elasticsearch",
+      "lang": "Java",
+      "langPct": 97,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=29a928b6-fd32-4801-b687-103c727795f3",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372321",
+      "when": "2026-12-05T22:00:35Z",
+      "bytes": 2353859,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "dotnet-runtime",
+      "repo": "dotnet/runtime",
+      "lang": "C#",
+      "langPct": 76,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=8aee00ff-f017-4feb-9fec-d0833cf80e93",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372318",
+      "when": "2026-12-05T22:00:09Z",
+      "bytes": 1490844,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "apache-hadoop",
+      "repo": "apache/hadoop",
+      "lang": "Java",
+      "langPct": 90,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=d9668ff7-31e9-4a01-a4b2-9fe251475eb3",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372230",
+      "when": "2026-12-05T21:58:51Z",
+      "bytes": 1446518,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "dotnet-roslyn",
+      "repo": "dotnet/roslyn",
+      "lang": "C#",
+      "langPct": 75,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=a271fd77-380c-4bf8-baed-814598796234",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372292",
+      "when": "2026-12-05T21:59:07Z",
+      "bytes": 1286157,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "jetbrains-android",
+      "repo": "JetBrains/android",
+      "lang": "Kotlin",
+      "langPct": 63,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=460e3639-0cf4-48d7-956b-10a537e0c1b2",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372383",
+      "when": "2026-12-05T21:58:55Z",
+      "bytes": 1102276,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "apache-beam",
+      "repo": "apache/beam",
+      "lang": "Java",
+      "langPct": 62,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=fd971fc7-4e0d-48ac-ad17-ce3513261567",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372279",
+      "when": "2026-12-05T21:58:40Z",
+      "bytes": 922902,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "keycloak",
+      "repo": "keycloak/keycloak",
+      "lang": "Java",
+      "langPct": 88,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=a536db2e-cbd7-4f79-907b-f41fcaf43fc6",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372390",
+      "when": "2026-12-05T21:58:22Z",
+      "bytes": 866678,
+      "jsonAvailable": false,
+      "logAvailable": true
+    },
+    {
+      "app": "mono",
+      "repo": "mono/mono",
+      "lang": "C#",
+      "langPct": 89,
+      "profiler": "https://profiler.castsoftware.io/v2/results?at=59a553cc-d88d-43d1-befe-ca60b17df78d",
+      "log": "https://github.com/jainrahul0311/profiler-generator/actions/runs/47574097618/job/145843372268",
+      "when": "2026-12-05T21:59:34Z",
+      "bytes": 378644,
+      "jsonAvailable": false,
+      "logAvailable": true
+    }
+  ]
+}
